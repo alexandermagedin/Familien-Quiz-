@@ -1,0 +1,785 @@
+[
+  {
+    "frage": "Welches Tier hat drei Herzen?",
+    "antwort": "Oktopus",
+    "alternativen": [
+      "Krake",
+      "Octopus"
+    ],
+    "kategorie": "Biologie"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Kanada?",
+    "antwort": "Ottawa",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Metall hat das Symbol Ag?",
+    "antwort": "Silber",
+    "alternativen": [],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Wie viele Tasten hat ein klassisches Klavier normalerweise?",
+    "antwort": "88",
+    "alternativen": [
+      "achtundachtzig"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Welcher Planet hat die kürzeste Umlaufzeit um die Sonne?",
+    "antwort": "Merkur",
+    "alternativen": [],
+    "kategorie": "Weltall"
+  },
+  {
+    "frage": "In welchem Land liegt die Stadt Porto?",
+    "antwort": "Portugal",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie heißt der größte Knochen im menschlichen Körper?",
+    "antwort": "Oberschenkelknochen",
+    "alternativen": [
+      "Femur"
+    ],
+    "kategorie": "Körper"
+  },
+  {
+    "frage": "Welche Farbe entsteht beim Mischen von gelber und blauer Malfarbe?",
+    "antwort": "Grün",
+    "alternativen": [
+      "Gruen"
+    ],
+    "kategorie": "Alltag"
+  },
+  {
+    "frage": "Wer schrieb die Oper Die Zauberflöte (Musik)?",
+    "antwort": "Wolfgang Amadeus Mozart",
+    "alternativen": [
+      "Mozart"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Wie viele Ecken hat ein Würfel?",
+    "antwort": "8",
+    "alternativen": [
+      "acht"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welches Land schenkte den USA die Freiheitsstatue?",
+    "antwort": "Frankreich",
+    "alternativen": [],
+    "kategorie": "Geschichte"
+  },
+  {
+    "frage": "Aus welcher Hülsenfrucht wird Hummus traditionell hergestellt?",
+    "antwort": "Kichererbse",
+    "alternativen": [
+      "Kichererbsen"
+    ],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt der längste Fluss Europas?",
+    "antwort": "Wolga",
+    "alternativen": [
+      "Volga"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Minuten hat ein Tag?",
+    "antwort": "1440",
+    "alternativen": [
+      "1.440",
+      "1 440"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welches Gas macht den größten Anteil der Erdatmosphäre aus?",
+    "antwort": "Stickstoff",
+    "alternativen": [
+      "N2"
+    ],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Neuseeland?",
+    "antwort": "Wellington",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher Künstler malte Guernica?",
+    "antwort": "Pablo Picasso",
+    "alternativen": [
+      "Picasso"
+    ],
+    "kategorie": "Kunst"
+  },
+  {
+    "frage": "Wie heißt die Währung Japans?",
+    "antwort": "Yen",
+    "alternativen": [],
+    "kategorie": "Welt"
+  },
+  {
+    "frage": "Welches Organ produziert Insulin?",
+    "antwort": "Bauchspeicheldrüse",
+    "alternativen": [
+      "Pankreas"
+    ],
+    "kategorie": "Körper"
+  },
+  {
+    "frage": "Wie viele Felder hat ein Schachbrett?",
+    "antwort": "64",
+    "alternativen": [
+      "vierundsechzig"
+    ],
+    "kategorie": "Spiele"
+  },
+  {
+    "frage": "Welches Gewürz wird aus den Narben einer Krokusblüte gewonnen?",
+    "antwort": "Safran",
+    "alternativen": [],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "In welcher Stadt steht das Kolosseum?",
+    "antwort": "Rom",
+    "alternativen": [
+      "Roma"
+    ],
+    "kategorie": "Geschichte"
+  },
+  {
+    "frage": "Wie heißt die größte Insel der Welt, wenn Australien als Kontinent gilt?",
+    "antwort": "Grönland",
+    "alternativen": [
+      "Groenland"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher österreichische Komponist schrieb den Donauwalzer?",
+    "antwort": "Johann Strauss Sohn",
+    "alternativen": [
+      "Johann Strauss",
+      "Johann Strauß",
+      "Strauss",
+      "Strauß",
+      "Johann Strauss II"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Wie heißt die Einheit des elektrischen Widerstands?",
+    "antwort": "Ohm",
+    "alternativen": [],
+    "kategorie": "Technik"
+  },
+  {
+    "frage": "Wie viele Spieler stehen pro Fußballmannschaft regulär zu Spielbeginn auf dem Platz?",
+    "antwort": "11",
+    "alternativen": [
+      "elf"
+    ],
+    "kategorie": "Sport"
+  },
+  {
+    "frage": "Welche Stadt ist die Hauptstadt von Schweden?",
+    "antwort": "Stockholm",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher Kontinent hat keine dauerhaft ansässige einheimische Bevölkerung?",
+    "antwort": "Antarktika",
+    "alternativen": [
+      "Antarktis"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Vitamin bildet der Körper mithilfe von Sonnenlicht in der Haut?",
+    "antwort": "Vitamin D",
+    "alternativen": [
+      "D"
+    ],
+    "kategorie": "Körper"
+  },
+  {
+    "frage": "Wie heißt der Autor von Der kleine Prinz?",
+    "antwort": "Antoine de Saint-Exupéry",
+    "alternativen": [
+      "Saint-Exupéry",
+      "Saint Exupery",
+      "Antoine de Saint Exupery"
+    ],
+    "kategorie": "Literatur"
+  },
+  {
+    "frage": "Welcher Ozean ist der größte?",
+    "antwort": "Pazifik",
+    "alternativen": [
+      "Pazifischer Ozean"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Seiten hat ein regelmäßiges Sechseck?",
+    "antwort": "6",
+    "alternativen": [
+      "sechs"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welche Stadt liegt an der Seine?",
+    "antwort": "Paris",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Tier ist das größte heute lebende Säugetier?",
+    "antwort": "Blauwal",
+    "alternativen": [],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Welche Frucht ist die Hauptzutat von Guacamole?",
+    "antwort": "Avocado",
+    "alternativen": [],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Island?",
+    "antwort": "Reykjavík",
+    "alternativen": [
+      "Reykjavik"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Ringe hat das olympische Symbol?",
+    "antwort": "5",
+    "alternativen": [
+      "fünf"
+    ],
+    "kategorie": "Sport"
+  },
+  {
+    "frage": "Welcher Planet ist als Roter Planet bekannt?",
+    "antwort": "Mars",
+    "alternativen": [],
+    "kategorie": "Weltall"
+  },
+  {
+    "frage": "Welches Instrument hat Pedale, Manuale und oft Pfeifen?",
+    "antwort": "Orgel",
+    "alternativen": [],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Was ist die chemische Formel von Wasser?",
+    "antwort": "H2O",
+    "alternativen": [],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "In welchem Land liegt die Stadt Salzburg?",
+    "antwort": "Österreich",
+    "alternativen": [
+      "Oesterreich"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher Vogel kann rückwärts fliegen?",
+    "antwort": "Kolibri",
+    "alternativen": [],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Finnland?",
+    "antwort": "Helsinki",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Gramm sind ein Kilogramm?",
+    "antwort": "1000",
+    "alternativen": [
+      "tausend"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welcher Maler schuf die Mona Lisa?",
+    "antwort": "Leonardo da Vinci",
+    "alternativen": [
+      "Da Vinci"
+    ],
+    "kategorie": "Kunst"
+  },
+  {
+    "frage": "Wie heißt der höchste Berg Afrikas?",
+    "antwort": "Kilimandscharo",
+    "alternativen": [
+      "Kilimanjaro"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Tier trägt sein Junges typischerweise im Beutel?",
+    "antwort": "Känguru",
+    "alternativen": [
+      "Kaenguru"
+    ],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Wie viele Spieler hat eine Volleyballmannschaft in der Halle gleichzeitig auf dem Feld?",
+    "antwort": "6",
+    "alternativen": [
+      "sechs"
+    ],
+    "kategorie": "Sport"
+  },
+  {
+    "frage": "Welches Land hat die internationale Telefonvorwahl +46?",
+    "antwort": "Schweden",
+    "alternativen": [],
+    "kategorie": "Welt"
+  },
+  {
+    "frage": "Welche Nuss ist Hauptbestandteil von traditionellem Marzipan?",
+    "antwort": "Mandel",
+    "alternativen": [
+      "Mandeln"
+    ],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Norwegen?",
+    "antwort": "Oslo",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher Planet ist der größte unseres Sonnensystems?",
+    "antwort": "Jupiter",
+    "alternativen": [],
+    "kategorie": "Weltall"
+  },
+  {
+    "frage": "Wie viele Saiten hat eine klassische Gitarre normalerweise?",
+    "antwort": "6",
+    "alternativen": [
+      "sechs"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Wie heißt der Übergang von flüssig zu gasförmig?",
+    "antwort": "Verdampfen",
+    "alternativen": [
+      "Verdampfung",
+      "Verdunstung"
+    ],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Wer schrieb die Erzählung Die Verwandlung?",
+    "antwort": "Franz Kafka",
+    "alternativen": [
+      "Kafka"
+    ],
+    "kategorie": "Literatur"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Australien?",
+    "antwort": "Canberra",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Säugetier legt Eier und besitzt einen breiten Schnabel?",
+    "antwort": "Schnabeltier",
+    "alternativen": [],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Wie viele Sekunden hat eine Stunde?",
+    "antwort": "3600",
+    "alternativen": [
+      "3.600"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welches Land ist für die Region Toskana bekannt?",
+    "antwort": "Italien",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welche Pflanze liefert die Schoten für natürliches Vanillearoma?",
+    "antwort": "Vanilleorchidee",
+    "alternativen": [
+      "Vanille",
+      "Orchidee"
+    ],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Welches Metall hat das chemische Symbol Fe?",
+    "antwort": "Eisen",
+    "alternativen": [],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Irland?",
+    "antwort": "Dublin",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Beine hat eine Spinne?",
+    "antwort": "8",
+    "alternativen": [
+      "acht"
+    ],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Welcher Komponist schrieb die Neunte Sinfonie mit der Ode an die Freude?",
+    "antwort": "Ludwig van Beethoven",
+    "alternativen": [
+      "Beethoven"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Was misst ein Barometer?",
+    "antwort": "Luftdruck",
+    "alternativen": [
+      "Atmosphärendruck"
+    ],
+    "kategorie": "Technik"
+  },
+  {
+    "frage": "In welchem Land liegen die Pyramiden von Gizeh?",
+    "antwort": "Ägypten",
+    "alternativen": [
+      "Aegypten"
+    ],
+    "kategorie": "Geschichte"
+  },
+  {
+    "frage": "Welcher Käse wird traditionell für einen griechischen Bauernsalat verwendet?",
+    "antwort": "Feta",
+    "alternativen": [],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt der natürliche Satellit der Erde?",
+    "antwort": "Mond",
+    "alternativen": [],
+    "kategorie": "Weltall"
+  },
+  {
+    "frage": "Wie viele Nullen hat eine Million?",
+    "antwort": "6",
+    "alternativen": [
+      "sechs"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welches Tier ist das schnellste Landtier?",
+    "antwort": "Gepard",
+    "alternativen": [],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Spanien?",
+    "antwort": "Madrid",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welcher Künstler schnitt sich einen Teil seines Ohres ab?",
+    "antwort": "Vincent van Gogh",
+    "alternativen": [
+      "Van Gogh"
+    ],
+    "kategorie": "Kunst"
+  },
+  {
+    "frage": "Wie heißt die Wissenschaft vom Wetter?",
+    "antwort": "Meteorologie",
+    "alternativen": [],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Welche Sportart verwendet einen Puck?",
+    "antwort": "Eishockey",
+    "alternativen": [],
+    "kategorie": "Sport"
+  },
+  {
+    "frage": "Welches Obst wird traditionell für Calvados verwendet?",
+    "antwort": "Apfel",
+    "alternativen": [
+      "Äpfel",
+      "Aepfel"
+    ],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Griechenland?",
+    "antwort": "Athen",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Organ pumpt Blut durch den Körper?",
+    "antwort": "Herz",
+    "alternativen": [],
+    "kategorie": "Körper"
+  },
+  {
+    "frage": "Wie viele Monate haben mindestens 28 Tage?",
+    "antwort": "12",
+    "alternativen": [
+      "zwölf",
+      "zwoelf",
+      "alle"
+    ],
+    "kategorie": "Logik"
+  },
+  {
+    "frage": "Welche Stadt ist für den schiefen Turm bekannt?",
+    "antwort": "Pisa",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie heißt die Maßeinheit der Frequenz?",
+    "antwort": "Hertz",
+    "alternativen": [
+      "Hz"
+    ],
+    "kategorie": "Technik"
+  },
+  {
+    "frage": "Welcher Kontinent ist flächenmäßig der kleinste?",
+    "antwort": "Australien",
+    "alternativen": [
+      "Australien und Ozeanien",
+      "Ozeanien"
+    ],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Dänemark?",
+    "antwort": "Kopenhagen",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welche Farbe hat die mittlere Ampelleuchte?",
+    "antwort": "Gelb",
+    "alternativen": [
+      "Orange"
+    ],
+    "kategorie": "Alltag"
+  },
+  {
+    "frage": "Welcher Schriftsteller erfand Sherlock Holmes?",
+    "antwort": "Arthur Conan Doyle",
+    "alternativen": [
+      "Conan Doyle"
+    ],
+    "kategorie": "Literatur"
+  },
+  {
+    "frage": "Wie heißt die Währung der Schweiz?",
+    "antwort": "Schweizer Franken",
+    "alternativen": [
+      "Franken",
+      "CHF"
+    ],
+    "kategorie": "Welt"
+  },
+  {
+    "frage": "Welches Tier baut Dämme aus Holz?",
+    "antwort": "Biber",
+    "alternativen": [],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Wie viele Zähne hat ein vollständiges Erwachsenengebiss inklusive Weisheitszähnen?",
+    "antwort": "32",
+    "alternativen": [
+      "zweiunddreißig"
+    ],
+    "kategorie": "Körper"
+  },
+  {
+    "frage": "Welches Land hat die Hauptstadt Lissabon?",
+    "antwort": "Portugal",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Aus welcher Getreideart werden klassische Haferflocken hergestellt?",
+    "antwort": "Hafer",
+    "alternativen": [],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt die kleinste Primzahl?",
+    "antwort": "2",
+    "alternativen": [
+      "zwei"
+    ],
+    "kategorie": "Mathematik"
+  },
+  {
+    "frage": "Welche Stadt ist die Hauptstadt von Österreich?",
+    "antwort": "Wien",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Gas benötigen Menschen zur Zellatmung?",
+    "antwort": "Sauerstoff",
+    "alternativen": [
+      "O2"
+    ],
+    "kategorie": "Wissenschaft"
+  },
+  {
+    "frage": "Wer schrieb die Musik zu den Vier Jahreszeiten?",
+    "antwort": "Antonio Vivaldi",
+    "alternativen": [
+      "Vivaldi"
+    ],
+    "kategorie": "Musik"
+  },
+  {
+    "frage": "Welches Meer liegt zwischen Europa und Nordafrika?",
+    "antwort": "Mittelmeer",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Wie viele Karten hat ein französisches Standardkartenspiel ohne Joker?",
+    "antwort": "52",
+    "alternativen": [
+      "zweiundfünfzig"
+    ],
+    "kategorie": "Spiele"
+  },
+  {
+    "frage": "Welcher Planet besitzt das auffälligste Ringsystem?",
+    "antwort": "Saturn",
+    "alternativen": [],
+    "kategorie": "Weltall"
+  },
+  {
+    "frage": "Wie heißt die Hauptstadt von Polen?",
+    "antwort": "Warschau",
+    "alternativen": [],
+    "kategorie": "Geografie"
+  },
+  {
+    "frage": "Welches Tier ist auf dem Logo des WWF abgebildet?",
+    "antwort": "Panda",
+    "alternativen": [
+      "Großer Panda",
+      "Pandabär"
+    ],
+    "kategorie": "Tiere"
+  },
+  {
+    "frage": "Was ist die Hauptzutat von Sauerkraut?",
+    "antwort": "Weißkohl",
+    "alternativen": [
+      "Weisskohl",
+      "Weißkraut",
+      "Kraut"
+    ],
+    "kategorie": "Essen"
+  },
+  {
+    "frage": "Wie heißt die Einheit der elektrischen Spannung?",
+    "antwort": "Volt",
+    "alternativen": [
+      "V"
+    ],
+    "kategorie": "Technik"
+  },
+  {
+    "frage": "Welches geometrische Zeichen ist hier dargestellt?",
+    "antwort": "Dreieck",
+    "alternativen": [],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<polygon points='100,15 185,170 15,170' fill='#e7c47b'/>"
+  },
+  {
+    "frage": "Welche Zahl zeigt diese römische Schreibweise?",
+    "antwort": "14",
+    "alternativen": [
+      "vierzehn"
+    ],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<text x='100' y='125' text-anchor='middle' font-size='75' fill='#e7c47b'>XIV</text>"
+  },
+  {
+    "frage": "Welche Landesflagge ist das?",
+    "antwort": "Schweden",
+    "alternativen": [],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<rect width='200' height='180' fill='#006aa7'/><path d='M65 0V180 M0 90H200' stroke='#fecc00' stroke-width='26'/>"
+  },
+  {
+    "frage": "Welche Landesflagge ist das?",
+    "antwort": "Österreich",
+    "alternativen": [
+      "Oesterreich"
+    ],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<rect width='200' height='180' fill='#ed2939'/><rect y='60' width='200' height='60' fill='white'/>"
+  },
+  {
+    "frage": "Welche Schachfigur zeigt dieses Symbol?",
+    "antwort": "Springer",
+    "alternativen": [
+      "Pferd",
+      "Ross"
+    ],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<text x='100' y='150' text-anchor='middle' font-size='155' fill='#e7c47b'>♞</text>"
+  },
+  {
+    "frage": "Wie viele Punkte sind abgebildet?",
+    "antwort": "7",
+    "alternativen": [
+      "sieben"
+    ],
+    "kategorie": "Bildfrage",
+    "bildSVG": "<g fill='#e7c47b'><circle cx='40' cy='40' r='12'/><circle cx='100' cy='40' r='12'/><circle cx='160' cy='40' r='12'/><circle cx='70' cy='90' r='12'/><circle cx='130' cy='90' r='12'/><circle cx='40' cy='140' r='12'/><circle cx='160' cy='140' r='12'/></g>"
+  }
+]
